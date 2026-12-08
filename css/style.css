@@ -162,5 +162,5 @@ section{padding:var(--space-l) 0}
 .facts{gap:.25rem .6rem}
 .facts li:not(:last-child)::after{content:"\2022";margin-left:.6rem}
 h2 {
-  padding-top: 30px;
+  padding-top: 20px;
 }
